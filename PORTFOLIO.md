@@ -89,8 +89,10 @@ files:
   bundled dataset only
 - **Other projects:** Jarvis (Python voice assistant with Ollama, Qwen3 and
   ElevenLabs) and a TradingView Pine Script indicator
-- **Experience:** Newmark UK business rates internship, Shopify e-commerce
-  business, EY Foundation Tech Futures programme
+- **Experience section (`#experience`):** Newmark UK business rates internship,
+  Shopify e-commerce business, independent trading strategy research and Pine
+  Script indicator, Whimsi campus ambassador, and hackathons/programmes
+  (Imperial AI Society, EY Foundation Tech Futures, PwC)
 - **Activities:** Whimsi campus ambassador at the University of Greenwich;
   Imperial AI Society hackathon weekend, November 2026
 - **Coursework:** software engineering group project, team of five, work divided
