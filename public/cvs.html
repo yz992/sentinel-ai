@@ -1,0 +1,333 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="description" content="CVs of Yosef Zayed Al-Ansy — general, trading-focused and quantitative software versions. Public PDF links for job applications." />
+  <meta name="author" content="Yosef Zayed Al-Ansy" />
+  <title>CVs — Yosef Zayed Al-Ansy</title>
+  <link rel="icon" href="../assets/portfolio-favicon.svg" type="image/svg+xml" />
+  <link rel="preload" href="../assets/fonts/space-grotesk-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <link rel="preload" href="../assets/fonts/jetbrains-mono-latin.woff2" as="font" type="font/woff2" crossorigin />
+  <style>
+    :root {
+      --bg: #000000;
+      --ink: #f5f5f7;
+      --muted: #a7a7b2;
+      --dim: #7d7d88;
+      --violet: #8052ff;
+      --line: #26262c;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background:
+        radial-gradient(900px circle at 15% -10%, rgba(128, 82, 255, 0.16), transparent 55%),
+        var(--bg);
+      color: var(--ink);
+      font-family: 'Space Grotesk', Helvetica, Arial, sans-serif;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .wrap {
+      width: min(920px, calc(100% - 40px));
+      margin: 0 auto;
+    }
+
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .back {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      color: var(--ink);
+      font-size: 13px;
+      text-decoration: none;
+    }
+
+    .back:hover { color: var(--violet); }
+
+    .mono {
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 10px;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--dim);
+    }
+
+    main {
+      padding: 64px 0 80px;
+    }
+
+    .eyebrow {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      color: var(--violet);
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 11px;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      margin: 0 0 18px;
+    }
+
+    .dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--violet);
+      box-shadow: 0 0 12px var(--violet);
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(2.2rem, 6vw, 3.4rem);
+      line-height: 1.02;
+      letter-spacing: -0.045em;
+      font-weight: 600;
+    }
+
+    h1 em {
+      font-style: normal;
+      color: var(--violet);
+    }
+
+    .lede {
+      max-width: 620px;
+      margin: 20px 0 0;
+      color: var(--muted);
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+    .note {
+      margin: 12px 0 0;
+      color: var(--dim);
+      font-size: 13px;
+      line-height: 1.6;
+    }
+
+    .cards {
+      display: grid;
+      gap: 16px;
+      margin-top: 44px;
+    }
+
+    .card {
+      position: relative;
+      display: grid;
+      grid-template-columns: 1fr auto;
+      gap: 24px;
+      align-items: center;
+      padding: 26px 28px;
+      border: 1px solid var(--line);
+      border-radius: 14px;
+      background: rgba(10, 10, 13, 0.92);
+      transition: border-color 160ms ease, transform 160ms ease;
+    }
+
+    .card:hover {
+      border-color: rgba(128, 82, 255, 0.6);
+      transform: translateY(-2px);
+    }
+
+    .tag {
+      display: inline-block;
+      margin-bottom: 10px;
+      padding: 5px 10px;
+      border: 1px solid rgba(128, 82, 255, 0.45);
+      border-radius: 999px;
+      color: var(--violet);
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 9px;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+    }
+
+    .tag.general {
+      border-color: rgba(167, 167, 178, 0.35);
+      color: var(--muted);
+    }
+
+    .card h2 {
+      margin: 0;
+      font-size: 21px;
+      letter-spacing: -0.02em;
+      font-weight: 600;
+    }
+
+    .card p {
+      margin: 8px 0 0;
+      max-width: 560px;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.55;
+    }
+
+    .url {
+      display: block;
+      margin-top: 12px;
+      color: var(--dim);
+      font-family: 'JetBrains Mono', ui-monospace, monospace;
+      font-size: 10px;
+      word-break: break-all;
+    }
+
+    .actions {
+      display: flex;
+      flex-direction: column;
+      gap: 8px;
+      min-width: 148px;
+    }
+
+    .actions a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 10px 16px;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      color: var(--ink);
+      font-size: 12px;
+      font-weight: 600;
+      text-decoration: none;
+      white-space: nowrap;
+    }
+
+    .actions a.primary {
+      border-color: var(--violet);
+      background: var(--violet);
+      color: #000;
+    }
+
+    .actions a:hover {
+      filter: brightness(1.12);
+    }
+
+    .help {
+      margin-top: 40px;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: rgba(10, 10, 13, 0.7);
+    }
+
+    .help h3 {
+      margin: 0 0 8px;
+      font-size: 14px;
+      letter-spacing: -0.01em;
+    }
+
+    .help p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.65;
+    }
+
+    footer {
+      padding: 22px 0 40px;
+      border-top: 1px solid var(--line);
+      color: var(--dim);
+      font-size: 12px;
+    }
+
+    @media (max-width: 640px) {
+      .card {
+        grid-template-columns: 1fr;
+      }
+
+      .actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <a class="back" href="../">← Back to portfolio</a>
+      <span class="mono">Yosef Al-Ansy / CVs</span>
+    </header>
+
+    <main>
+      <p class="eyebrow"><span class="dot" aria-hidden="true"></span> Documents</p>
+      <h1>Curriculum <em>vitae.</em></h1>
+      <p class="lede">
+        Choose the version that fits the role. Each link below is a public PDF —
+        you can copy the address straight into a job application and anyone can
+        open it without signing in.
+      </p>
+      <p class="note">
+        Last updated December 2026. All versions are one page and ATS-readable.
+      </p>
+
+      <div class="cards">
+        <article class="card">
+          <div>
+            <span class="tag general">General</span>
+            <h2>General CV</h2>
+            <p>A broad overview of education, projects, experience and skills. Use this when no specific role is listed.</p>
+            <code class="url">https://yz992.github.io/sentinel-ai/public/cv.pdf</code>
+          </div>
+          <div class="actions">
+            <a class="primary" href="https://yz992.github.io/sentinel-ai/public/cv.pdf" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>
+            <a href="https://yz992.github.io/sentinel-ai/public/cv.pdf" download="Yosef-Al-Ansy-CV.pdf">Download ↓</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">Trading / investment</span>
+            <h2>Citadel — Investment Trading Intern</h2>
+            <p>Tailored for trading and investment roles. Leads with independent trading research, backtesting and the Pine Script indicator.</p>
+            <code class="url">https://yz992.github.io/sentinel-ai/public/cv-citadel.pdf</code>
+          </div>
+          <div class="actions">
+            <a class="primary" href="https://yz992.github.io/sentinel-ai/public/cv-citadel.pdf" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>
+            <a href="https://yz992.github.io/sentinel-ai/public/cv-citadel.pdf" download="Yosef-Al-Ansy-Citadel-CV.pdf">Download ↓</a>
+          </div>
+        </article>
+
+        <article class="card">
+          <div>
+            <span class="tag">Quantitative software</span>
+            <h2>Point72 — Quant Software Developer Intern</h2>
+            <p>Tailored for quantitative software roles. Leads with Python/JavaScript tooling, systematic testing and the rule-based analysis platform.</p>
+            <code class="url">https://yz992.github.io/sentinel-ai/public/cv-point72.pdf</code>
+          </div>
+          <div class="actions">
+            <a class="primary" href="https://yz992.github.io/sentinel-ai/public/cv-point72.pdf" target="_blank" rel="noopener noreferrer">Open PDF ↗</a>
+            <a href="https://yz992.github.io/sentinel-ai/public/cv-point72.pdf" download="Yosef-Al-Ansy-Point72-CV.pdf">Download ↓</a>
+          </div>
+        </article>
+      </div>
+
+      <div class="help">
+        <h3>Using a link in an application</h3>
+        <p>
+          Paste the full address from any card into the “Portfolio / CV URL” field.
+          It points to a public GitHub Pages file, so no login or permission is
+          needed. If you want a different file name, the download links save the
+          PDF with a descriptive name on the recipient’s device.
+        </p>
+      </div>
+    </main>
+
+    <footer>© <span id="year">2026</span> Yosef Zayed Al-Ansy · Public documents</footer>
+  </div>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

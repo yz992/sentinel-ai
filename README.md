@@ -1,6 +1,25 @@
+# Yosef Zayed Al-Ansy — Portfolio + Sentinel AI
+
+The repository root hosts the personal portfolio of Yosef Zayed Al-Ansy, a computer science student. The original Sentinel AI app is preserved as a local demo and a full case study.
+
+- **Portfolio (live):** https://yz992.github.io/sentinel-ai/
+- **Sentinel AI case study:** `work/sentinel-ai.html`
+- **Sentinel AI live demo:** https://yz992.github.io/sentinel-ai/sentinel-ai.html
+- **CV hub — all versions:** https://yz992.github.io/sentinel-ai/public/cvs.html
+- **General CV:** `public/cv.pdf` (editable source: `public/cv.html`)
+- **Trading / investment CV:** `public/cv-citadel.pdf`
+- **Quantitative software CV:** `public/cv-point72.pdf`
+- **Portfolio setup, editing guide and checklist:** [PORTFOLIO.md](PORTFOLIO.md)
+
+The two targeted CVs are published as-is from the supplied one-page PDFs. Use the
+CV hub link in applications when you want the recruiter to choose, or paste a
+direct PDF URL for the role you are applying to.
+
+---
+
 # Sentinel AI
 
-Live demo: https://yz992.github.io/sentinel-ai/
+Live demo: https://yz992.github.io/sentinel-ai/sentinel-ai.html
 
 **A local-first threat detection and investigation workspace for suspicious links, images, QR codes and messages.**
 
@@ -102,7 +121,7 @@ Sentinel AI is a static single-page application. There is no build step and no s
 
 ```mermaid
 flowchart TD
-    A[index.html<br/>App shell, navigation, section markup] --> B[assets/styles.css<br/>Original design system]
+    A[sentinel-ai.html<br/>App shell, navigation, section markup] --> B[assets/styles.css<br/>Original design system]
     A --> C[assets/platform.css<br/>SOC workspace components]
     A --> D[assets/scanner.js<br/>Detection engine]
     A --> E[assets/intel.js<br/>Indicator extraction, local analysis, graph data]
@@ -228,7 +247,7 @@ Benign fixtures are not automatically dangerous. Trusted services, ordinary mess
 ./start.sh
 ```
 
-Then open **http://127.0.0.1:4173**.
+Then open **http://127.0.0.1:4173** for the portfolio, or **http://127.0.0.1:4173/sentinel-ai.html** for the Sentinel AI demo.
 
 If you prefer to start the server manually:
 
@@ -398,10 +417,15 @@ Clearing the indicator ledger does not automatically re-import indicators from r
 ## Project structure
 
 ```text
-index.html                     Application shell and all workspace markup
+index.html                     Personal portfolio homepage
+work/                          Portfolio case studies and project template
+sentinel-ai.html               Sentinel AI application shell and workspace markup
 README.md                      This document
+PORTFOLIO.md                   Portfolio setup, editing guide and checklist
 start.sh                       Local static server (Python 3)
 
+assets/portfolio.css           Portfolio design system and responsive rules
+assets/portfolio.js            Portfolio navigation, constellation and fallbacks
 assets/styles.css              Original design system
 assets/platform.css            SOC workspace components and responsive rules
 assets/scanner.js              Deterministic detection engine
