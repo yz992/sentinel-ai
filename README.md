@@ -17,6 +17,10 @@ direct PDF URL for the role you are applying to.
 
 ---
 
+## Quantitative finance and systems projects
+
+Runnable Python projects covering market making, limit-order-book matching, portfolio risk and event-driven backtesting: [browse the projects](projects/README.md). The examples use synthetic data or user-supplied prices and are for learning, not evidence of live trading performance.
+
 # Sentinel AI
 
 Live demo: https://yz992.github.io/sentinel-ai/sentinel-ai.html
